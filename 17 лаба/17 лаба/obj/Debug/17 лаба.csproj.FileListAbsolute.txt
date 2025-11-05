@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\17 лаба\17 лаба\bin\Debug\17 лаба.exe.config
+C:\Users\HP\source\repos\17 лаба\17 лаба\bin\Debug\17 лаба.exe
+C:\Users\HP\source\repos\17 лаба\17 лаба\bin\Debug\17 лаба.pdb
+C:\Users\HP\source\repos\17 лаба\17 лаба\obj\Debug\17 лаба.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\17 лаба\17 лаба\obj\Debug\17 лаба.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\17 лаба\17 лаба\obj\Debug\17 лаба.exe
+C:\Users\HP\source\repos\17 лаба\17 лаба\obj\Debug\17 лаба.pdb
